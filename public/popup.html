@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8" /><title>TracePack</title
+><style>
+  body {
+    width: 258px;
+    background: #10131b;
+    color: white;
+    font: 14px system-ui;
+    padding: 16px;
+  }
+  button {
+    width: 100%;
+    border: 0;
+    border-radius: 7px;
+    padding: 12px;
+    background: #283144;
+    color: white;
+    cursor: pointer;
+    margin: 5px auto;
+  }
+  #toggle {
+    background: #64e4c3;
+    color: #102620;
+    font-weight: bold;
+  }
+  p {
+    color: #b1b9ce;
+    line-height: 1.55;
+  }
+</style>
+<h2>TracePack</h2>
+<p id="state">Checking capture…</p>
+<button id="toggle" disabled>Start capture</button
+><button hidden id="shot">Save local screenshot</button
+><button id="open">Open dashboard →</button>
+<p>Values and URLs excluded. Local screenshots may show private information.</p>
+<script src="popup.js"></script>

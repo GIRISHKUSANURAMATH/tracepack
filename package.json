@@ -1,0 +1,35 @@
+{
+  "name": "tracepack",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "e2e": "node tests/demo.mjs",
+    "cli": "node dist/cli.mjs",
+    "lint": "prettier --check src tests *.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "playwright": "1.63.0",
+    "lucide-react": "0.511.0",
+    "zod": "4.6.7"
+  },
+  "description": "Capture privacy-filtered browser debugging timelines and replay supported interactions on local test fixtures.",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3",
+    "esbuild": "0.25.12",
+    "prettier": "3.10.2"
+  }
+}

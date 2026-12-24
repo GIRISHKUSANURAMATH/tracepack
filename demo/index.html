@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8" /><title>Fieldwork | Checkout lab</title>
+<style>
+  body {
+    background: #eeeae1;
+    color: #26332e;
+    font: 18px system-ui;
+    margin: 10vh auto;
+    width: min(90%, 520px);
+  }
+  section {
+    background: white;
+    border-radius: 18px;
+    padding: 32px;
+  }
+  input,
+  button {
+    box-sizing: border-box;
+    font: inherit;
+    padding: 14px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #bcbcbc;
+    margin: 10px 0;
+  }
+  button {
+    background: #144b40;
+    color: white;
+    cursor: pointer;
+  }
+  strong {
+    color: #ae3524;
+  }
+</style>
+<small>FIELDWORK / TEST STOREFRONT</small>
+<h1>Review your order</h1>
+<section>
+  Field notebook · $18
+  <hr />
+  <label
+    >Test password (dummy data only)<input
+      type="password"
+      autocomplete="off" /></label
+  ><button>Apply discount</button><button>Place test order</button
+  ><strong role="status"></strong>
+</section>
+<script>
+  const [coupon, order] = document.querySelectorAll("button"),
+    out = document.querySelector("strong");
+  coupon.onclick = async () => {
+    const res = await fetch("/discount?token=fixture_hidden");
+    out.textContent = "Discount unavailable · " + res.status;
+    console.error("fixture_hidden discount rejected");
+  };
+  order.onclick = () => {
+    location.hash = "payment";
+    out.textContent = "Payment failed · cart missing";
+    throw Error("fixture_hidden cart missing");
+  };
+</script>

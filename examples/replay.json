@@ -1,0 +1,29 @@
+{
+  "log": [
+    {
+      "step": "Password",
+      "result": "manual"
+    },
+    {
+      "button": 1,
+      "result": "clicked"
+    },
+    {
+      "button": 2,
+      "result": "clicked"
+    }
+  ],
+  "expected": [
+    "Console error",
+    "HTTP 503",
+    "Uncaught error"
+  ],
+  "observed": [
+    "HTTP 503",
+    "Console error",
+    "Uncaught error"
+  ],
+  "missing": [],
+  "matched": true,
+  "manual": 1
+}

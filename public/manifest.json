@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TracePack",
+  "version": "0.1.0",
+  "description": "Capture once. Reproduce anywhere.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

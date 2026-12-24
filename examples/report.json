@@ -1,0 +1,23 @@
+{
+  "session": "af966f49-5c68-410c-a7f1-3baabd461a60",
+  "started": "2026-12-24T15:19:02.661Z",
+  "events": 11,
+  "counts": {
+    "Navigation": 2,
+    "Click": 2,
+    "Input": 1,
+    "Console": 2,
+    "Network": 1,
+    "DOM": 2,
+    "Screenshot": 1
+  },
+  "passwordEdits": 1,
+  "privacy": "No URLs, values, console text, headers, cookies or page pixels. Frames contain control geometry only.",
+  "steps": [
+    "Page loaded",
+    "Password",
+    "Button · #1",
+    "Button · #2",
+    "Route change"
+  ]
+}
